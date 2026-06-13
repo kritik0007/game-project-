@@ -32,9 +32,10 @@ Space	Attack (Combo System)
 
 
 ⚔ Features
+
 🧠 Combat Mechanics
 
-3-hit combo chain
+3-hit combos chain
 
 Damage scaling per combo step
 
