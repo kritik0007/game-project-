@@ -11,7 +11,7 @@ This project demonstrates core game loop architecture, collision detection, stat
 
 Side-view 2D fighting
 
-Player vs AI opponent
+Player vs AI opponents
 
 Combo-based attack system
 
