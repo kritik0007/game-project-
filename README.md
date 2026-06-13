@@ -17,7 +17,7 @@ Combo-based attack system
 
 Knockback physics
 
-Health bars
+Health bar
 
 Game over overlay
 
